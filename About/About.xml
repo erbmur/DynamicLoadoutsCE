@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>Dynamic Loadouts for Combat Extended</name>
+  <author>Erbug</author>
+  <packageId>Erbug.DynamicLoadoutsCE</packageId>
+  <modVersion>0.3.3</modVersion>
+  <supportedVersions>
+    <li>1.7</li>
+  </supportedVersions>
+  <modDependencies>
+    <li>
+      <packageId>brrainz.harmony</packageId>
+      <displayName>Harmony</displayName>
+      <steamWorkshopUrl>https://steamcommunity.com/sharedfiles/filedetails/?id=2009463077</steamWorkshopUrl>
+    </li>
+    <li>
+      <packageId>CETeam.CombatExtended</packageId>
+      <displayName>Combat Extended</displayName>
+      <steamWorkshopUrl>https://steamcommunity.com/sharedfiles/filedetails/?id=2890901044</steamWorkshopUrl>
+    </li>
+  </modDependencies>
+  <loadAfter>
+    <li>brrainz.harmony</li>
+    <li>CETeam.CombatExtended</li>
+  </loadAfter>
+  <description>Give your Combat Extended colonists flexible loadouts instead of assigning every weapon and ammunition type by hand.
+
+Adds eleven generic weapon and ammunition categories, configurable ammunition and magazine targets for the equipped weapon, one carried ranged weapon, or all assigned carried ranged weapons, configurable pickup preferences, and optional automatic weapon upgrades, ammunition-shortage replacements and weapon-change notifications.
+
+Requires Harmony and Combat Extended. Configure the options under Mod settings &gt; Dynamic Loadouts CE. Version 0.3.3 for RimWorld 1.7. Independently developed community mod; not an official Combat Extended release.</description>
+</ModMetaData>
